@@ -47,5 +47,4 @@ Here is an example of the prediction output:
 ![Prediction Screenshot](image/img2.png)
 
 
-## Project Structure
 
