@@ -48,3 +48,9 @@ Here is an example of the prediction output:
 
 
 
+## Live Demo
+
+🚀 Deployed Application:  
+👉 [https://customer-churn-prediction18.streamlit.app](https://customer-churn-prediction18.streamlit.app/)
+
+
